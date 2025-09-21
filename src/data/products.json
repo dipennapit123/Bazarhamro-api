@@ -1,0 +1,51 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Mouse",
+    "description": "Ergonomic wireless mouse with USB receiver",
+    "price": 25.99,
+    "category": "Electronics",
+    "stock": 120
+  },
+  {
+    "id": 2,
+    "name": "Bluetooth Headphones",
+    "description": "Noise-cancelling over-ear bluetooth headphones",
+    "price": 89.99,
+    "category": "Electronics",
+    "stock": 80
+  },
+  {
+    "id": 3,
+    "name": "Coffee Mug",
+    "description": "Ceramic coffee mug with a capacity of 350ml",
+    "price": 9.99,
+    "category": "Kitchen",
+    "stock": 200
+  },
+  {
+    "id": 4,
+    "name": "Yoga Mat",
+    "description": "Non-slip yoga mat, 6mm thickness",
+    "price": 35,
+    "category": "Fitness",
+    "stock": 50
+  },
+  {
+    "id": 5,
+    "name": "LED Desk Lamp",
+    "description": "Adjustable brightness LED desk lamp with USB charging port",
+    "price": 45.5,
+    "category": "Home Office",
+    "stock": 70
+  },
+  {
+    "id": 1,
+    "name": "Gaming chair",
+    "description": "Ergonomic wireless mouse with USB receiver",
+    "price": 20,
+    "category": "Furniture",
+    "stock": 100
+  }
+
+]

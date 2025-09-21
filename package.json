@@ -1,10 +1,12 @@
 {
   "name": "bazarhamro",
   "version": "1.0.0",
+  "type": "module",
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon src/app.js"
   },
   "repository": {
     "type": "git",
@@ -16,5 +18,13 @@
   "bugs": {
     "url": "https://github.com/dipennapit123/Bazarhamro-api/issues"
   },
-  "homepage": "https://github.com/dipennapit123/Bazarhamro-api#readme"
+  "homepage": "https://github.com/dipennapit123/Bazarhamro-api#readme",
+  "dependencies": {
+    "body-parser": "^2.2.0",
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
 }
