@@ -3,10 +3,12 @@ import bodyParser from "body-parser";
 
 import config from "./config/config.js";
 import productRoutes from "./routes/productRoute.js";
+import connectDB from "./config/database.js";
 
 const app = express();
+connectDB();
 
-app.use(bodyParser.json())
+app.use(bodyParser.json());
 
 app.get("/", (req, res) => {
   res.status(200).json({
@@ -16,8 +18,6 @@ app.get("/", (req, res) => {
     version: config.version,
   });
 });
-
-
 
 app.use("/products", productRoutes);
 

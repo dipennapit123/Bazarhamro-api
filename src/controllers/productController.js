@@ -1,19 +1,13 @@
 import productServices from "../services/productServices.js";
+// import Product from "../models/Product.js"
 
-const getProducts = (req, res) => {
-  const filteredProducts = productServices.getProducts(req.query);
-  res.status(200).json(filteredProducts);
+const createProduct = async (req, res) => {
+  try {
+    const data = await productServices.createProduct(req.body);
+    res.status(201).json(data);
+  } catch (error) {
+    res.status(500).send(error.message);
+  }
 };
 
-const getProductById = (req, res) => {
-  const id = req.params.id;
-  const product = productServices.getProductById(id);
-  res.json(product);
-};
-
-const createProduct = (req, res) => {
-  productServices.createProduct(req.body);
-  res.status(200).json("Product created successfully");
-};
-
-export default { getProducts, getProductById, createProduct };
+export default {  createProduct };

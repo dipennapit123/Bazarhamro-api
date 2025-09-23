@@ -1,26 +1,12 @@
-import fs from "fs";
+
+import Product from "../models/Product.js";
 
 //
-const rawData = fs.readFileSync("./src/data/products.json", "utf8");
-const products = JSON.parse(rawData);
 
-const getProducts = (query) => {
-  const filteredProducts = products.filter(
-    (product) => product.category == query.category
-  );
-  return filteredProducts;
-};
-
-const getProductById = (id) => {
-  const foundProduct = products.find((product) => product.id == id);
-  return foundProduct;
-};
-
-const createProduct = (data) => {
+const createProduct = async (data) => {
   //create product
-
-  products.push(data);
-  fs.writeFileSync("./src/data/products.json", JSON.stringify(products));
+  const createdProduct = await Product.create(data);
+  return createdProduct;
 };
 
-export default { getProducts, getProductById, createProduct };
+export default {  createProduct };
