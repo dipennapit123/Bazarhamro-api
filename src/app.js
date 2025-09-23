@@ -3,10 +3,18 @@ import bodyParser from "body-parser";
 
 import config from "./config/config.js";
 import productRoutes from "./routes/productRoute.js";
+<<<<<<< HEAD
 import connectDB from "./config/database.js";
 
 const app = express();
 connectDB();
+=======
+import mongoose from "mongoose";
+import connectDB from "./config/database.js";
+
+const app = express();
+connectDB()
+>>>>>>> Database
 
 app.use(bodyParser.json());
 
