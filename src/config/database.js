@@ -7,7 +7,7 @@ async function connectDB() {
     console.log(`MongoDB connected:${status.connection.host}`);
   } catch (error) {
     console.log(error);
-    process.exit(1);
+    process.exit(1)
   }
 }
 
